@@ -1,0 +1,10 @@
+PORT=5000
+
+MONGO_URI=your_mongodb_uri
+
+SALESFORCE_CLIENT_ID=your_consumer_key
+SALESFORCE_CLIENT_SECRET=your_consumer_secret
+
+SALESFORCE_USERNAME=your_salesforce_username
+SALESFORCE_PASSWORD=your_salesforce_password
+SALESFORCE_SECURITY_TOKEN=your_security_token
